@@ -9,5 +9,5 @@ window.AI_OFFICE_CONFIG = {
   RELAY_BASE_URL: "",
 
   // 예: "123456789012-abcdefghijklmnop.apps.googleusercontent.com"
-  GOOGLE_CLIENT_ID: "",
+  GOOGLE_CLIENT_ID: "469005028222-crvjffkp5ep69e8c7l1n8uvelnl7fkl2.apps.googleusercontent.com",
 };
